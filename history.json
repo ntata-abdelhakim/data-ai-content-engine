@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "covered_urls": [
+    "https://news.ycombinator.com/item?id=50840628",
+    "https://huggingface.co/papers/2612.17181",
+    "https://huggingface.co/papers/2612.14777",
+    "https://huggingface.co/papers/2612.17246"
+  ],
+  "entries": [
+    {
+      "timestamp_utc": "2026-12-11T16:44:51.704054+00:00",
+      "source": "hackernews",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "url_normalized": "https://news.ycombinator.com/item?id=50840628",
+      "published_at": "2026-12-10T16:47:56+00:00",
+      "score": 78,
+      "author": "atarus",
+      "draft_path": "drafts/2026-12-11_show-hn-cekura-benchmarking-emotional-intelligence-in-voice.md",
+      "linkedin_post_preview": "Ever wondered if a voice AI can truly understand your emotions? Cekura, a new benchmark for emotional intelligence in voice AI, shows how to quantify empathy, sarcasm, and frustrat",
+      "article_title": "Benchmarking Emotional Intelligence in Voice AI",
+      "typefully_status": "skipped_dry_run",
+      "typefully_response": {}
+    },
+    {
+      "timestamp_utc": "2026-12-11T16:52:33.622001+00:00",
+      "source": "huggingface_daily_papers",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "url_normalized": "https://huggingface.co/papers/2612.17181",
+      "published_at": null,
+      "score": null,
+      "author": null,
+      "draft_path": "drafts/2026-12-11_3d-coding-foundations-representations-methods-benchmarks-and.md",
+      "linkedin_post_preview": "🚀 Ever wondered how 3D models are turning into AI-ready data? A fresh paper on Hugging Face Daily Papers dives into 3D Coding—covering foundations, representations, methods, benchm",
+      "article_title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "typefully_status": "error:RuntimeError",
+      "typefully_response": {
+        "error": "Typefully API error 422 POST /v2/social-sets/383437/drafts: {\"error\": {\"code\": \"VALIDATION_ERROR\", \"message\": \"Some fields are invalid.\", \"details\": [{\"message\": \"Field required\", \"field\": \"platforms\", \"type\": \"missing\"}, {\"message\": \"Extra inputs are not permitted\", \"field\": \"text\", \"type\": \"extra_forbidden\"}, {\"message\": \"Extra inputs are not permitted\", \"field\": \"title\", \"type\": \"extra_forbidden\"}]}}"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:02:59.693484+00:00",
+      "source": "huggingface_daily_papers",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "url_normalized": "https://huggingface.co/papers/2612.14777",
+      "published_at": null,
+      "score": null,
+      "author": null,
+      "draft_path": "drafts/2026-12-11_object-anchor-scaling-instance-centric-generative-video-rend.md",
+      "linkedin_post_preview": "🚀 Ever wondered how to generate video frames that keep objects looking consistent across shots? The new *Object Anchor* paper on Hugging Face Daily Papers dives into instance‑centr",
+      "article_title": "Object Anchor: Scaling Instance‑Centric Generative Video Rendering",
+      "typefully_status": "error:RuntimeError",
+      "typefully_response": {
+        "error": "Typefully API error 400 POST /v2/social-sets/383437/drafts: {\"error\": {\"code\": \"VALIDATION_ERROR\", \"message\": \"Tags 'ai-engineering', 'data-engineering', 'learning-in-public' do not exist in this social set\", \"details\": [{\"field\": \"tags\", \"message\": \"Tags 'ai-engineering', 'data-engineering', 'learning-in-public' do not exist in this social set\"}]}}"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-11T17:05:13.242525+00:00",
+      "source": "huggingface_daily_papers",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "url_normalized": "https://huggingface.co/papers/2612.17246",
+      "published_at": null,
+      "score": null,
+      "author": null,
+      "draft_path": "drafts/2026-12-11_understanding-and-harnessing-latent-knowledge-in-large-found.md",
+      "linkedin_post_preview": "Ever wondered how LLMs actually *know* what they say? A new paper on Hugging Face Daily Papers, \"Understanding and Harnessing Latent Knowledge in Large Foundation Models\", dives in",
+      "article_title": "Unpacking Latent Knowledge in Foundation Models: A Practical Guide for Data & AI Engineers",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12595056,
+        "social_set_id": 383437,
+        "draft_id": 12595056,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-11T17:05:14.163Z",
+        "updated_at": "2026-12-11T17:05:14.163Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+        "tags": [],
+        "preview": "Ever wondered how LLMs actually *know* what they say? A new paper on Hugging Face Daily Papers,...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12595056&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "Ever wondered how LLMs actually *know* what they say? A new paper on Hugging Face Daily Papers, \"Understanding and Harnessing Latent Knowledge in Large Foundation Models\", dives into the hidden facts baked into these models. For data and AI engineers, the key takeaway is simple: you can *probe* a model’s hidden state to pull out useful facts—turning a black‑box into a knowledge source. Build a lightweight pipeline that queries embeddings, filters high‑confidence facts, and pushes them into a graph database. This turns your model into an instant knowledge base you can query, fine‑tune, or enrich with your own data. The next step? Experiment with a mini‑project: extract product specifications from a product‑review model and store them in Neo4j for downstream recommendation engines. How would you apply latent knowledge probing in your own projects? #AIEngineering #DataEngineering #LLM https://huggingface.co/papers/2612.17246",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    }
+  ]
+}
