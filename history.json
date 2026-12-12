@@ -4,7 +4,8 @@
     "https://news.ycombinator.com/item?id=50840628",
     "https://huggingface.co/papers/2612.17181",
     "https://huggingface.co/papers/2612.14777",
-    "https://huggingface.co/papers/2612.17246"
+    "https://huggingface.co/papers/2612.17246",
+    "https://arxiv.org/abs/2509.24372"
   ],
   "entries": [
     {
@@ -93,6 +94,86 @@
             "posts": [
               {
                 "text": "Ever wondered how LLMs actually *know* what they say? A new paper on Hugging Face Daily Papers, \"Understanding and Harnessing Latent Knowledge in Large Foundation Models\", dives into the hidden facts baked into these models. For data and AI engineers, the key takeaway is simple: you can *probe* a model’s hidden state to pull out useful facts—turning a black‑box into a knowledge source. Build a lightweight pipeline that queries embeddings, filters high‑confidence facts, and pushes them into a graph database. This turns your model into an instant knowledge base you can query, fine‑tune, or enrich with your own data. The next step? Experiment with a mini‑project: extract product specifications from a product‑review model and store them in Neo4j for downstream recommendation engines. How would you apply latent knowledge probing in your own projects? #AIEngineering #DataEngineering #LLM https://huggingface.co/papers/2612.17246",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T23:45:04.542493+00:00",
+      "source": "hackernews",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "url_normalized": "https://arxiv.org/abs/2509.24372",
+      "published_at": "2026-12-11T17:12:56+00:00",
+      "score": 222,
+      "author": "mrkn1",
+      "draft_path": "drafts/2026-12-12_evolution-strategies-at-scale-llm-fine-tuning-beyond-reinfor.md",
+      "linkedin_post_preview": "Ever wondered how LLMs can be fine-tuned without the usual RL loop? The new paper \"Evolution strategies at scale: LLM fine‑tuning beyond reinforcement learning\" shows that you can ",
+      "article_title": "Evolution Strategies for LLM Fine‑Tuning",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12623955,
+        "social_set_id": 383437,
+        "draft_id": 12623955,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-12T23:45:04.444Z",
+        "updated_at": "2026-12-12T23:45:04.443Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "tags": [],
+        "preview": "Ever wondered how LLMs can be fine-tuned without the usual RL loop? The new paper \"Evolution...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12623955&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "Ever wondered how LLMs can be fine-tuned without the usual RL loop? The new paper \"Evolution strategies at scale: LLM fine‑tuning beyond reinforcement learning\" shows that you can replace policy gradients with a population‑based search that is embarrassingly parallel and reward‑free. For a data/AI engineer, this means you can spin up dozens of workers on a cluster, mutate weights, and let a simple fitness metric (e.g. perplexity on a held‑out set) steer the search. It cuts down on the hyper‑parameter gymnastics of RLHF and lets you iterate faster on real data pipelines. The practical takeaway: start by implementing a lightweight ES loop in your training script, benchmark it against a small RL baseline, and observe how the parallelism scales on your cluster. What would you try first with ES on your own model? Check out the paper here: https://arxiv.org/abs/2509.24372 #LLM #DataEngineering #AIEngineering #EvolutionStrategies",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
