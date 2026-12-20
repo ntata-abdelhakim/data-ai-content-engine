@@ -5,7 +5,8 @@
     "https://huggingface.co/papers/2612.17181",
     "https://huggingface.co/papers/2612.14777",
     "https://huggingface.co/papers/2612.17246",
-    "https://arxiv.org/abs/2509.24372"
+    "https://arxiv.org/abs/2509.24372",
+    "https://sshu.sh"
   ],
   "entries": [
     {
@@ -174,6 +175,86 @@
             "posts": [
               {
                 "text": "Ever wondered how LLMs can be fine-tuned without the usual RL loop? The new paper \"Evolution strategies at scale: LLM fine‑tuning beyond reinforcement learning\" shows that you can replace policy gradients with a population‑based search that is embarrassingly parallel and reward‑free. For a data/AI engineer, this means you can spin up dozens of workers on a cluster, mutate weights, and let a simple fitness metric (e.g. perplexity on a held‑out set) steer the search. It cuts down on the hyper‑parameter gymnastics of RLHF and lets you iterate faster on real data pipelines. The practical takeaway: start by implementing a lightweight ES loop in your training script, benchmark it against a small RL baseline, and observe how the parallelism scales on your cluster. What would you try first with ES on your own model? Check out the paper here: https://arxiv.org/abs/2509.24372 #LLM #DataEngineering #AIEngineering #EvolutionStrategies",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-20T14:07:56.151570+00:00",
+      "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "url_normalized": "https://sshu.sh",
+      "published_at": "2026-12-19T22:27:57+00:00",
+      "score": 83,
+      "author": "bpierre",
+      "draft_path": "drafts/2026-12-20_sshush-a-policy-aware-ssh-agent.md",
+      "linkedin_post_preview": "What if your SSH agent could enforce security policies on the fly? 🚀\n\nI stumbled across SSHush (https://sshu.sh/), a policy‑aware SSH agent that lets you define fine‑grained access",
+      "article_title": "SSHush: Building a Policy‑Aware SSH Agent for Secure Data Pipelines",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12830516,
+        "social_set_id": 383437,
+        "draft_id": 12830516,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-20T14:07:56.083Z",
+        "updated_at": "2026-12-20T14:07:56.082Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] SSHush – a policy-aware SSH agent",
+        "tags": [],
+        "preview": "What if your SSH agent could enforce security policies on the fly? 🚀\n\nI stumbled across SSHush...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12830516&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "What if your SSH agent could enforce security policies on the fly? 🚀\n\nI stumbled across SSHush (https://sshu.sh/), a policy‑aware SSH agent that lets you define fine‑grained access rules for keys and hosts. For anyone building data pipelines or AI models that touch remote servers, this is a game‑changer: you no longer rely on static key files or manual scripts to lock down who can connect where.\n\nPractical takeaway: integrate a policy layer into your SSH workflow and you can automatically block rogue connections, rotate keys on schedule, and audit every authentication attempt—all without changing your existing deployment scripts. This means tighter security for data ingestion, model training, and model serving pipelines.\n\nIf you’re already managing SSH keys in a CI/CD or data‑engineering context, consider whether a policy‑driven agent could save you time and reduce risk.\n\nHow do you currently manage SSH keys in your data workflows? 🤔\n\n#DataEngineering #AIEngineering #Security #DevOps",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
