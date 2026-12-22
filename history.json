@@ -6,7 +6,8 @@
     "https://huggingface.co/papers/2612.14777",
     "https://huggingface.co/papers/2612.17246",
     "https://arxiv.org/abs/2509.24372",
-    "https://sshu.sh"
+    "https://sshu.sh",
+    "https://commontraces.org"
   ],
   "entries": [
     {
@@ -255,6 +256,86 @@
             "posts": [
               {
                 "text": "What if your SSH agent could enforce security policies on the fly? 🚀\n\nI stumbled across SSHush (https://sshu.sh/), a policy‑aware SSH agent that lets you define fine‑grained access rules for keys and hosts. For anyone building data pipelines or AI models that touch remote servers, this is a game‑changer: you no longer rely on static key files or manual scripts to lock down who can connect where.\n\nPractical takeaway: integrate a policy layer into your SSH workflow and you can automatically block rogue connections, rotate keys on schedule, and audit every authentication attempt—all without changing your existing deployment scripts. This means tighter security for data ingestion, model training, and model serving pipelines.\n\nIf you’re already managing SSH keys in a CI/CD or data‑engineering context, consider whether a policy‑driven agent could save you time and reduce risk.\n\nHow do you currently manage SSH keys in your data workflows? 🤔\n\n#DataEngineering #AIEngineering #Security #DevOps",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-22T15:37:00.172336+00:00",
+      "source": "hackernews",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "url_normalized": "https://commontraces.org",
+      "published_at": "2026-12-21T19:52:37+00:00",
+      "score": 873,
+      "author": "MonLiH",
+      "draft_path": "drafts/2026-12-22_upload-your-agent-logs-to-accelerate-open-source-llm-researc.md",
+      "linkedin_post_preview": "What if your everyday chatbot logs could power the next wave of LLM breakthroughs? CommonTraces.org is turning that idea into reality by inviting developers to upload agent logs, c",
+      "article_title": "Uploading Agent Logs to Accelerate Open‑Source LLM Research",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12893672,
+        "social_set_id": 383437,
+        "draft_id": 12893672,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-22T15:37:00.112Z",
+        "updated_at": "2026-12-22T15:37:00.112Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Upload your agent logs to accelerate open-source LLM research",
+        "tags": [],
+        "preview": "What if your everyday chatbot logs could power the next wave of LLM breakthroughs? CommonTraces.org...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12893672&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "What if your everyday chatbot logs could power the next wave of LLM breakthroughs? CommonTraces.org is turning that idea into reality by inviting developers to upload agent logs, creating a massive, open‑source dataset that researchers can use to fine‑tune and audit LLMs. As a data‑engineering student, I see a clear path: 1️⃣ Capture logs in a structured format (JSON, Parquet), 2️⃣ Use a streaming pipeline (Kafka/Flink) to push them to a cloud bucket, 3️⃣ Tag them with minimal metadata (model ID, timestamp, purpose) and 4️⃣ Anonymise personally‑identifiable info before sharing. The result? A reproducible, privacy‑safe data lake that accelerates experimentation while keeping compliance in check.\n\nPractical takeaway: Build a lightweight ingestion script that runs in your dev environment, validates schema, and pushes to a shared bucket. This gives you hands‑on experience with data pipelines, schema enforcement, and privacy‑preserving transformations—exactly the skills recruiters in data‑engineering & AI‑engineering look for.\n\nHow would you balance data utility with privacy when sharing logs? Check out https://commontraces.org/ for the project details. #DataEngineering #AIEngineering #LLM #OpenSource",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
