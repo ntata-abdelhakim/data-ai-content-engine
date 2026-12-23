@@ -7,7 +7,8 @@
     "https://huggingface.co/papers/2612.17246",
     "https://arxiv.org/abs/2509.24372",
     "https://sshu.sh",
-    "https://commontraces.org"
+    "https://commontraces.org",
+    "https://github.com/erfanzar/inferrex"
   ],
   "entries": [
     {
@@ -336,6 +337,86 @@
             "posts": [
               {
                 "text": "What if your everyday chatbot logs could power the next wave of LLM breakthroughs? CommonTraces.org is turning that idea into reality by inviting developers to upload agent logs, creating a massive, open‑source dataset that researchers can use to fine‑tune and audit LLMs. As a data‑engineering student, I see a clear path: 1️⃣ Capture logs in a structured format (JSON, Parquet), 2️⃣ Use a streaming pipeline (Kafka/Flink) to push them to a cloud bucket, 3️⃣ Tag them with minimal metadata (model ID, timestamp, purpose) and 4️⃣ Anonymise personally‑identifiable info before sharing. The result? A reproducible, privacy‑safe data lake that accelerates experimentation while keeping compliance in check.\n\nPractical takeaway: Build a lightweight ingestion script that runs in your dev environment, validates schema, and pushes to a shared bucket. This gives you hands‑on experience with data pipelines, schema enforcement, and privacy‑preserving transformations—exactly the skills recruiters in data‑engineering & AI‑engineering look for.\n\nHow would you balance data utility with privacy when sharing logs? Check out https://commontraces.org/ for the project details. #DataEngineering #AIEngineering #LLM #OpenSource",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-23T15:34:10.446440+00:00",
+      "source": "hackernews",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "url_normalized": "https://github.com/erfanzar/inferrex",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "score": 86,
+      "author": "erfanzar",
+      "draft_path": "drafts/2026-12-23_show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-m.md",
+      "linkedin_post_preview": "What if a 95B LLM could run on a laptop with only 23 GiB of RAM? 🤯 Inferrax shows it’s possible using Rust + Metal and a Mixture‑of‑Experts (MoE) design. The engine is open‑source ",
+      "article_title": "Inferrax: Running a 95B Mixture‑of‑Experts LLM on 23 GiB with Rust and Metal",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12920321,
+        "social_set_id": 383437,
+        "draft_id": 12920321,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-23T15:34:10.350Z",
+        "updated_at": "2026-12-23T15:34:10.349Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "tags": [],
+        "preview": "What if a 95B LLM could run on a laptop with only 23 GiB of RAM? 🤯 Inferrax shows it’s possible...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12920321&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "What if a 95B LLM could run on a laptop with only 23 GiB of RAM? 🤯 Inferrax shows it’s possible using Rust + Metal and a Mixture‑of‑Experts (MoE) design. The engine is open‑source on GitHub, and it demonstrates how to squeeze huge models into tight memory budgets by routing tokens through a subset of experts. For aspiring Data/AI engineers, the key takeaway is: if you’re building inference pipelines on commodity GPUs, consider Rust for low‑level speed and Metal for efficient GPU dispatch. Plus, MoE lets you scale parameters without proportional memory growth. This means you can prototype large models locally before scaling out to the cloud. How would you leverage Rust/Metal for your next inference project? #LLM #Rust #DataEngineering #AIEngineering https://github.com/erfanzar/inferrex",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
