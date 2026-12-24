@@ -8,7 +8,8 @@
     "https://arxiv.org/abs/2509.24372",
     "https://sshu.sh",
     "https://commontraces.org",
-    "https://github.com/erfanzar/inferrex"
+    "https://github.com/erfanzar/inferrex",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
   ],
   "entries": [
     {
@@ -417,6 +418,86 @@
             "posts": [
               {
                 "text": "What if a 95B LLM could run on a laptop with only 23 GiB of RAM? 🤯 Inferrax shows it’s possible using Rust + Metal and a Mixture‑of‑Experts (MoE) design. The engine is open‑source on GitHub, and it demonstrates how to squeeze huge models into tight memory budgets by routing tokens through a subset of experts. For aspiring Data/AI engineers, the key takeaway is: if you’re building inference pipelines on commodity GPUs, consider Rust for low‑level speed and Metal for efficient GPU dispatch. Plus, MoE lets you scale parameters without proportional memory growth. This means you can prototype large models locally before scaling out to the cloud. How would you leverage Rust/Metal for your next inference project? #LLM #Rust #DataEngineering #AIEngineering https://github.com/erfanzar/inferrex",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-24T15:28:37.799929+00:00",
+      "source": "hackernews",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "url_normalized": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "published_at": "2026-12-23T19:56:25+00:00",
+      "score": 197,
+      "author": "rtam07",
+      "draft_path": "drafts/2026-12-24_firecracker-vs-gvisor-for-ai-agent-sandboxes.md",
+      "linkedin_post_preview": "Ever wondered which sandbox tech gives AI agents the edge? In a recent Hacker News discussion, rtam07 compares Firecracker and GVisor for AI agent sandboxes. Firecracker, a lightwe",
+      "article_title": "Firecracker vs. GVisor: Choosing the Right Sandbox for AI Agents",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12950462,
+        "social_set_id": 383437,
+        "draft_id": 12950462,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-24T15:28:37.701Z",
+        "updated_at": "2026-12-24T15:28:37.700Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Firecracker vs. GVisor for AI Agent Sandboxes",
+        "tags": [],
+        "preview": "Ever wondered which sandbox tech gives AI agents the edge? In a recent Hacker News discussion,...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12950462&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "Ever wondered which sandbox tech gives AI agents the edge? In a recent Hacker News discussion, rtam07 compares Firecracker and GVisor for AI agent sandboxes. Firecracker, a lightweight VM hypervisor, offers near‑native performance and minimal overhead, making it ideal when you need fast, isolated compute for inference workloads. GVisor, a user‑space kernel, adds richer networking and compatibility features, which can simplify deployment in environments that already run Docker or Kubernetes. The practical takeaway: if latency and resource efficiency are top priorities, go Firecracker; if you need robust networking and easier integration with existing container stacks, GVisor can win. As a Data/AI engineer, the choice directly impacts your pipeline’s throughput and operational complexity. Which would you pick for your next AI sandbox project? #AIEngineering #DataEngineering #Sandboxing https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
