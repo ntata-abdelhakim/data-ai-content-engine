@@ -9,7 +9,8 @@
     "https://sshu.sh",
     "https://commontraces.org",
     "https://github.com/erfanzar/inferrex",
-    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "https://github.com/cl3m/swift-native"
   ],
   "entries": [
     {
@@ -498,6 +499,86 @@
             "posts": [
               {
                 "text": "Ever wondered which sandbox tech gives AI agents the edge? In a recent Hacker News discussion, rtam07 compares Firecracker and GVisor for AI agent sandboxes. Firecracker, a lightweight VM hypervisor, offers near‑native performance and minimal overhead, making it ideal when you need fast, isolated compute for inference workloads. GVisor, a user‑space kernel, adds richer networking and compatibility features, which can simplify deployment in environments that already run Docker or Kubernetes. The practical takeaway: if latency and resource efficiency are top priorities, go Firecracker; if you need robust networking and easier integration with existing container stacks, GVisor can win. As a Data/AI engineer, the choice directly impacts your pipeline’s throughput and operational complexity. Which would you pick for your next AI sandbox project? #AIEngineering #DataEngineering #Sandboxing https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-25T15:30:16.902730+00:00",
+      "source": "hackernews",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "url_normalized": "https://github.com/cl3m/swift-native",
+      "published_at": "2026-12-25T14:02:29+00:00",
+      "score": 17,
+      "author": "cl3m",
+      "draft_path": "drafts/2026-12-25_show-hn-swift-native-ios-and-android-apps-in-swift-with-hot.md",
+      "linkedin_post_preview": "What if you could write a single codebase that runs on both iOS and Android, and see changes instantly? Swift Native does just that – it lets you build native mobile apps in Swift ",
+      "article_title": "Building AI‑Powered Mobile Apps with Swift Native: A Data Engineer’s Playbook",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 12974759,
+        "social_set_id": 383437,
+        "draft_id": 12974759,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-25T15:30:16.796Z",
+        "updated_at": "2026-12-25T15:30:16.795Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+        "tags": [],
+        "preview": "What if you could write a single codebase that runs on both iOS and Android, and see changes...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=12974759&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "What if you could write a single codebase that runs on both iOS and Android, and see changes instantly? Swift Native does just that – it lets you build native mobile apps in Swift with hot‑reload, cutting the usual platform friction. As a Master 1 SIIA student diving into data and AI engineering, this is a game‑changer for prototyping AI‑powered mobile apps. You can embed Core ML or TensorFlow Lite models, pull data from your data pipelines, and iterate on UI and inference logic in real time. The result? Faster end‑to‑end experimentation, fewer platform‑specific bugs, and a smoother path from model training to deployment on device. If you’re building ML demos, dashboards, or lightweight data‑driven apps, consider adopting Swift Native to accelerate your workflow. How would you use a cross‑platform Swift stack for an AI‑powered mobile prototype? #SwiftNative #CrossPlatform #DataEngineering #AIEngineering https://github.com/cl3m/swift-native",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
