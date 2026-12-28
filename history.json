@@ -11,7 +11,8 @@
     "https://github.com/erfanzar/inferrex",
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "https://github.com/cl3m/swift-native",
-    "https://github.com/LewisOrton/tailremote"
+    "https://github.com/LewisOrton/tailremote",
+    "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10"
   ],
   "entries": [
     {
@@ -660,6 +661,86 @@
             "posts": [
               {
                 "text": "What if your remote desktop could fit on a floppy disk? 🤔 Tailremote, a tiny WebRTC desktop streamer, proves that even the most constrained environments can host real‑time video. The project packs a full WebRTC stack into a 1.44 MB binary, making it ideal for edge AI scenarios where bandwidth and storage are at a premium. For aspiring Data/AI engineers, this demonstrates how to build lightweight data pipelines: use WebRTC’s peer‑to‑peer transport to stream sensor logs, model inference results, or remote debugging sessions without heavy cloud backends. The key takeaway? When designing AI workflows for edge or IoT devices, prioritize minimal footprint and native streaming protocols—WebRTC can be a game‑changer. How would you leverage ultra‑lightweight streaming in your next AI project? #WebRTC #DataEngineering #AIEngineering #LowBandwidth #LearningInPublic https://github.com/LewisOrton/tailremote",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-28T18:41:00.016089+00:00",
+      "source": "hackernews",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "url_normalized": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+      "published_at": "2026-12-27T22:55:25+00:00",
+      "score": 72,
+      "author": "runtimenotes",
+      "draft_path": "drafts/2026-12-28_optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb.md",
+      "linkedin_post_preview": "🚀 Ever wondered how to squeeze a large LLM into a single GB10 GPU? I just read a deep dive on optimizing DeepSeek‑v4.1‑Flash‑1214 inference that shows you can get real‑world perfor",
+      "article_title": "Optimizing DeepSeek‑v4.1‑Flash‑1214 Inference on a Single GB10",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 13056676,
+        "social_set_id": 383437,
+        "draft_id": 13056676,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-28T18:40:59.912Z",
+        "updated_at": "2026-12-28T18:40:59.911Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "tags": [],
+        "preview": "🚀 Ever wondered how to squeeze a large LLM into a single GB10 GPU? I just read a deep dive on...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=13056676&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "🚀 Ever wondered how to squeeze a large LLM into a single GB10 GPU? I just read a deep dive on optimizing DeepSeek‑v4.1‑Flash‑1214 inference that shows you can get real‑world performance without a fancy cluster.\n\nThe article walks through profiling, 4‑bit quantization, pruning, and memory‑layout tricks that cut GPU memory by 70% and boost throughput by 3× on a single GB10. For aspiring Data/AI engineers, the practical takeaway is clear: start with a memory profiler, then apply the lightest compression that still keeps accuracy in check. That’s the sweet spot between engineering effort and inference speed.\n\nIf you’re building on limited GPU resources, these techniques are game‑changing. Try a quick 4‑bit test on your own model and measure the difference.\n\nWhat’s the biggest bottleneck you face when deploying LLMs on edge GPUs? Let me know! #AIEngineering #DataEngineering #MLops\n\nRead the full post: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
