@@ -12,7 +12,8 @@
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
     "https://github.com/cl3m/swift-native",
     "https://github.com/LewisOrton/tailremote",
-    "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10"
+    "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+    "https://github.com/kklemon/gpucc"
   ],
   "entries": [
     {
@@ -741,6 +742,86 @@
             "posts": [
               {
                 "text": "🚀 Ever wondered how to squeeze a large LLM into a single GB10 GPU? I just read a deep dive on optimizing DeepSeek‑v4.1‑Flash‑1214 inference that shows you can get real‑world performance without a fancy cluster.\n\nThe article walks through profiling, 4‑bit quantization, pruning, and memory‑layout tricks that cut GPU memory by 70% and boost throughput by 3× on a single GB10. For aspiring Data/AI engineers, the practical takeaway is clear: start with a memory profiler, then apply the lightest compression that still keeps accuracy in check. That’s the sweet spot between engineering effort and inference speed.\n\nIf you’re building on limited GPU resources, these techniques are game‑changing. Try a quick 4‑bit test on your own model and measure the difference.\n\nWhat’s the biggest bottleneck you face when deploying LLMs on edge GPUs? Let me know! #AIEngineering #DataEngineering #MLops\n\nRead the full post: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-30T15:49:55.570659+00:00",
+      "source": "hackernews",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc",
+      "url_normalized": "https://github.com/kklemon/gpucc",
+      "published_at": "2026-12-27T22:56:12+00:00",
+      "score": 129,
+      "author": "kklemon",
+      "draft_path": "drafts/2026-12-30_show-hn-gpucc-an-experimental-fully-gpu-based-c-compiler.md",
+      "linkedin_post_preview": "What if your compiler could run entirely on the GPU? 🚀\n\nThe new *gpucc* project (https://github.com/kklemon/gpucc) shows that a full C compiler—lexer, parser, optimizer, and codege",
+      "article_title": "GPUcc: Exploring Fully GPU‑Based C Compilation for Data & AI Engineers",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 13109606,
+        "social_set_id": 383437,
+        "draft_id": 13109606,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-30T15:49:55.483Z",
+        "updated_at": "2026-12-30T15:49:55.482Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] Show HN: gpucc – An experimental fully GPU-based C compiler",
+        "tags": [],
+        "preview": "What if your compiler could run entirely on the GPU? 🚀\n\nThe new *gpucc* project...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=13109606&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "What if your compiler could run entirely on the GPU? 🚀\n\nThe new *gpucc* project (https://github.com/kklemon/gpucc) shows that a full C compiler—lexer, parser, optimizer, and codegen—can be executed on CUDA cores. For a data‑oriented AI engineer, this means the same GPU you use for training can also accelerate the compilation of the data‑processing code that feeds your models.\n\nPractical takeaway: By offloading compilation to the GPU, you can parallelize traditionally serial compiler phases, reduce compile times for large codebases, and keep the GPU busy doing useful work during CI/CD or nightly data‑pipeline builds.\n\nIf you’re building data pipelines or custom model training scripts, consider experimenting with GPU‑accelerated compilation to shave hours off build cycles and free up CPU resources for other tasks.\n\nHow would you use GPU‑accelerated compilation in your workflow?\n\n#DataEngineering #AIEngineering #GPU",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
