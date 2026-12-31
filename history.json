@@ -13,7 +13,8 @@
     "https://github.com/cl3m/swift-native",
     "https://github.com/LewisOrton/tailremote",
     "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
-    "https://github.com/kklemon/gpucc"
+    "https://github.com/kklemon/gpucc",
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac"
   ],
   "entries": [
     {
@@ -822,6 +823,86 @@
             "posts": [
               {
                 "text": "What if your compiler could run entirely on the GPU? 🚀\n\nThe new *gpucc* project (https://github.com/kklemon/gpucc) shows that a full C compiler—lexer, parser, optimizer, and codegen—can be executed on CUDA cores. For a data‑oriented AI engineer, this means the same GPU you use for training can also accelerate the compilation of the data‑processing code that feeds your models.\n\nPractical takeaway: By offloading compilation to the GPU, you can parallelize traditionally serial compiler phases, reduce compile times for large codebases, and keep the GPU busy doing useful work during CI/CD or nightly data‑pipeline builds.\n\nIf you’re building data pipelines or custom model training scripts, consider experimenting with GPU‑accelerated compilation to shave hours off build cycles and free up CPU resources for other tasks.\n\nHow would you use GPU‑accelerated compilation in your workflow?\n\n#DataEngineering #AIEngineering #GPU",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-31T16:02:09.044717+00:00",
+      "source": "hackernews",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "url_normalized": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+      "published_at": "2026-12-31T14:04:36+00:00",
+      "score": 69,
+      "author": "nwcs",
+      "draft_path": "drafts/2026-12-31_good-enough-local-inference-on-mac.md",
+      "linkedin_post_preview": "Ever wondered if you can run AI inference right on your laptop without cloud costs? The recent discussion on Hacker News about \"Good Enough\" Local Inference on Mac shows that with ",
+      "article_title": "Good Enough: Local AI Inference on Mac for Data & AI Engineers",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 13136381,
+        "social_set_id": 383437,
+        "draft_id": 13136381,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2026-12-31T16:02:08.933Z",
+        "updated_at": "2026-12-31T16:02:08.932Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] \"Good Enough\" Local Inference on Mac",
+        "tags": [],
+        "preview": "Ever wondered if you can run AI inference right on your laptop without cloud costs? The recent...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=13136381&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "Ever wondered if you can run AI inference right on your laptop without cloud costs? The recent discussion on Hacker News about \"Good Enough\" Local Inference on Mac shows that with the right tools—ONNX, CoreML, and a bit of model pruning—you can get a decent inference pipeline up and running on a macOS machine in under an hour. For aspiring Data/AI engineers, the key takeaway is: start small, optimize for size first, then performance. Don’t wait for a GPU; use quantization to keep the model lightweight and deployable in a CI/CD pipeline. The article also highlights how to integrate the inference step directly into your ETL workflow, keeping data processing and model inference in a single local environment. Curious how you’ll tackle local inference in your next project? Share your thoughts below! https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ #DataEngineering #AIEngineering #LocalInference",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
