@@ -14,7 +14,8 @@
     "https://github.com/LewisOrton/tailremote",
     "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
     "https://github.com/kklemon/gpucc",
-    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac"
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+    "https://1950stelevision.com"
   ],
   "entries": [
     {
@@ -903,6 +904,86 @@
             "posts": [
               {
                 "text": "Ever wondered if you can run AI inference right on your laptop without cloud costs? The recent discussion on Hacker News about \"Good Enough\" Local Inference on Mac shows that with the right tools—ONNX, CoreML, and a bit of model pruning—you can get a decent inference pipeline up and running on a macOS machine in under an hour. For aspiring Data/AI engineers, the key takeaway is: start small, optimize for size first, then performance. Don’t wait for a GPU; use quantization to keep the model lightweight and deployable in a CI/CD pipeline. The article also highlights how to integrate the inference step directly into your ETL workflow, keeping data processing and model inference in a single local environment. Curious how you’ll tackle local inference in your next project? Share your thoughts below! https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ #DataEngineering #AIEngineering #LocalInference",
+                "media_ids": [],
+                "linkedin_reshare_urn": null,
+                "hide_link_preview": false
+              }
+            ],
+            "settings": null
+          },
+          "mastodon": {
+            "enabled": false
+          },
+          "threads": {
+            "enabled": false
+          },
+          "bluesky": {
+            "enabled": false
+          },
+          "substack": {
+            "enabled": false
+          },
+          "x_article": null
+        },
+        "x_published_url": null,
+        "linkedin_published_url": null,
+        "mastodon_published_url": null,
+        "threads_published_url": null,
+        "bluesky_published_url": null,
+        "substack_published_url": null,
+        "x_article_published_url": null,
+        "x_post_published_at": null,
+        "linkedin_post_published_at": null,
+        "mastodon_post_published_at": null,
+        "threads_post_published_at": null,
+        "bluesky_post_published_at": null,
+        "substack_post_published_at": null,
+        "x_article_published_at": null,
+        "scratchpad_text": null,
+        "parent_draft_id": null,
+        "parent_social_set_id": null,
+        "parent_offset_seconds": null,
+        "engagement_kind": null,
+        "follows_parent": false
+      }
+    },
+    {
+      "timestamp_utc": "2027-01-01T16:26:05.912765+00:00",
+      "source": "hackernews",
+      "title": "1950s television – 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "url_normalized": "https://1950stelevision.com",
+      "published_at": "2026-12-28T03:33:53+00:00",
+      "score": 58,
+      "author": "ggm",
+      "draft_path": "drafts/2027-01-01_1950s-television-6-channels-live-streaming.md",
+      "linkedin_post_preview": "Hook: Imagine streaming 6 live TV channels from the 1950s—no satellites, no internet, just analog signals and a handful of receivers. That was the reality of early broadcast tech, ",
+      "article_title": "Reconstructing 1950s Live TV: Lessons for Modern Data & AI Pipelines",
+      "typefully_status": "draft_created",
+      "typefully_response": {
+        "id": 13162380,
+        "social_set_id": 383437,
+        "draft_id": 13162380,
+        "status": "draft",
+        "publish_state": null,
+        "created_at": "2027-01-01T16:26:05.831Z",
+        "updated_at": "2027-01-01T16:26:05.830Z",
+        "scheduled_date": null,
+        "published_at": null,
+        "draft_title": "[Draft] 1950s television – 6 channels, live streaming",
+        "tags": [],
+        "preview": "Hook: Imagine streaming 6 live TV channels from the 1950s—no satellites, no internet, just analog...",
+        "share_url": null,
+        "private_url": "https://typefully.com/?d=13162380&a=383437",
+        "platforms": {
+          "x": {
+            "enabled": false
+          },
+          "linkedin": {
+            "enabled": true,
+            "posts": [
+              {
+                "text": "Hook: Imagine streaming 6 live TV channels from the 1950s—no satellites, no internet, just analog signals and a handful of receivers. That was the reality of early broadcast tech, and it’s a gold mine for modern data engineers.\n\nBack in 2026, a Hacker News thread highlighted a site that recreates this era’s streaming setup: https://1950stelevision.com/. The discussion reveals how limited bandwidth and simple protocols forced engineers to optimize data flow with brutal efficiency—think compression, error handling, and real‑time scheduling.\n\nToday’s data pipelines can learn a lot from that mindset: prioritize latency, build lightweight data formats, and treat every byte as valuable. If you’re building streaming analytics, consider how a 1950s system handled packet loss—perhaps a simple forward error correction layer or a retry strategy could reduce your cloud costs.\n\nWhat lightweight data strategy would you adopt if you only had 6 channels of bandwidth? #DataEngineering #AIEngineering #Streaming #LearningInPublic",
                 "media_ids": [],
                 "linkedin_reshare_urn": null,
                 "hide_link_preview": false
